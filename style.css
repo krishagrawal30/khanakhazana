@@ -1185,13 +1185,11 @@ h1, h2, h3, h4 {
   /* Order */
   .order-menu-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
   .form-grid { grid-template-columns: 1fr; }
-
   .cart-list li {
     flex-wrap: wrap;
     gap: .4rem;
   }
 }
-
 @media (max-width: 480px) {
   .brand { font-size: 1.3rem; }
   .order-menu-grid { grid-template-columns: 1fr; }
