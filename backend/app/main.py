@@ -1,5 +1,7 @@
-from fastapi import FastAPI
-
+from fastapi import FastAPI, Depends
+from sqlalchemy.orm import Session
+from sqlalchemy import text
+from app.database import get_db
 app = FastAPI(
     title="KhanaKhazana API",
     description="Backend for KhanaKhazana food ordering platform",
@@ -16,4 +18,12 @@ def home():
 def health():
     return {
         "status": "healthy"
+    }
+
+@app.get("/db-check")
+def database_check(db: Session = Depends(get_db)):
+    db.execute(text("SELECT 1"))
+
+    return {
+        "message": "PostgreSQL connected successfully!"
     }
