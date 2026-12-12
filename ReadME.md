@@ -3,9 +3,7 @@
 <img src="images/khana-removebg-preview.png" alt="KhanaKhazana logo" width="170">
 
 # KhanaKhazana 👨‍🍳
-
 ### *The taste you deserve.*
-
 A warm, single-page ordering experience built for lovers of Indian vegetarian cuisine — browse a curated menu, build a live cart, and check out, without ever leaving the page.
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
